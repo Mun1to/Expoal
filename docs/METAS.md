@@ -65,7 +65,7 @@ Progreso por niveles, sin fechas. Cada meta desbloquea la siguiente.
       enlace de vídeo con lista de fondo (`&list=`) se sigue tratando como un solo vídeo, sin
       sustos. Modo vídeo o audio; sin edición por vídeo ni modo texto
 - [ ] Extraer `expoal-core` si Rolyal lo necesita en su servidor
-- [ ] Descargar solo un fragmento SIN bajar el vídeo entero (hoy el recorte de duración
+- [x] Descargar solo un fragmento SIN bajar el vídeo entero (hoy el recorte de duración
       descarga todo y corta después; esto sería ahorro de datos, no una función nueva)
 - [ ] Varias descargas a la vez (hoy la cola es de una en una). Con los fragmentos concurrentes
       de v2.3.0 se gana casi la misma velocidad sin tocar la arquitectura, así que esto solo
